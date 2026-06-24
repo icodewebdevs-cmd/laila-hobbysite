@@ -1,0 +1,15 @@
+.favorites{
+    text-align: center;
+color:black;
+grid-template-columns:auto;
+}
+body{
+    background-color:rgb(181, 181, 181);
+    background-color:rgb(181, 181, 181);
+}
+#Drawingguide{
+    background-color:coral;
+    color:black;
+    padding:40px;
+    text-align:center;
+}
